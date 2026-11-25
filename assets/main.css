@@ -1708,6 +1708,83 @@ h4 {
     gap: 0.45rem;
 }
 
+/* YouTube Livestream Heads-Up Banner (under The Wedding Day cards) */
+.livestream-banner {
+    max-width: 780px;
+    margin: 2rem auto 0;
+    padding: 1.15rem 1.55rem;
+    border-radius: 24px;
+    background: rgba(255, 253, 249, 0.9);
+    border: 1px solid rgba(173, 131, 68, 0.34);
+    box-shadow: 0 14px 34px rgba(29, 48, 34, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.4rem;
+}
+
+.livestream-info {
+    display: flex;
+    align-items: center;
+    gap: 0.95rem;
+    min-width: 0;
+}
+
+.livestream-icon-badge {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(214, 138, 152, 0.18);
+    border: 1px solid rgba(169, 92, 107, 0.28);
+    color: var(--dusty-rose-deep);
+}
+
+.livestream-copy-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.livestream-title {
+    font-family: "Lora", Georgia, serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--ink-espresso);
+    line-height: 1.25;
+}
+
+.livestream-desc {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--ink-muted);
+}
+
+.livestream-soon-pill {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1.05rem;
+    border-radius: 999px;
+    background: var(--ivory-silk);
+    border: 1px dashed rgba(181, 142, 84, 0.52);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--antique-gold);
+    white-space: nowrap;
+}
+
+.livestream-watch-btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
 .swatch-chip {
     display: inline-flex;
     align-items: center;
@@ -4460,6 +4537,20 @@ html.reveal-ready [data-reveal].is-visible {
     .travel-teaser-card {
         padding: 1.85rem 1.3rem;
         border-radius: 22px;
+    }
+
+    .livestream-banner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.25rem 1.15rem;
+        margin-top: 1.45rem;
+        border-radius: 20px;
+    }
+
+    .livestream-info {
+        flex-direction: column;
+        gap: 0.6rem;
     }
 
     .travel-page-topbar {

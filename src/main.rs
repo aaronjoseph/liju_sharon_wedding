@@ -32,6 +32,7 @@ const LIJU_WHATSAPP_NUMBER: &str = "919037569110";
 const SHARON_WHATSAPP_NUMBER: &str = "919844348041";
 const GOOGLE_SHEETS_WEBHOOK_URL: &str = "https://script.google.com/macros/s/AKfycbwc5AE_05hsVLx0QKlHUwUGxtgN8wAbkuWMrQ41i7DwVnHyaZZzgzWYwPVxRtIL9KGNGg/exec";
 const MEMORY_WALL_URL: &str = "https://photos.app.goo.gl/1gW4Lzezf9qKHPKJ6";
+const YOUTUBE_LIVESTREAM_URL: &str = "";
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Lang {
@@ -1199,6 +1200,46 @@ fn EventsSection() -> Element {
                                     "{tr(lang, \"Add to Calendar ↓\", \"കലണ്ടറിൽ ചേർക്കുക ↓\")}"
                                 }
                             }
+                        }
+                    }
+                }
+
+                div { class: "livestream-banner", "data-reveal": "",
+                    div { class: "livestream-info",
+                        span { class: "livestream-icon-badge", "aria-hidden": "true",
+                            svg {
+                                view_box: "0 0 24 24",
+                                width: "20",
+                                height: "20",
+                                fill: "currentColor",
+                                path { d: "M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42a2.5 2.5 0 0 0-1.76 1.77C2 8.76 2 12 2 12s0 3.24.42 4.81a2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77C22 15.24 22 12 22 12s0-3.24-.42-4.81ZM10 15.2V8.8l5.2 3.2-5.2 3.2Z" }
+                            }
+                        }
+                        div { class: "livestream-copy-group",
+                            h3 { class: "livestream-title",
+                                "{tr(lang, \"YouTube Livestream\", \"യൂട്യൂബ് ലൈവ് സ്ട്രീം\")}"
+                            }
+                            p { class: "livestream-desc",
+                                if YOUTUBE_LIVESTREAM_URL.is_empty() {
+                                    "{tr(lang, \"Joining from afar? We hope to share a YouTube livestream link here closer to the wedding day.\", \"ദൂരെ നിന്ന് പങ്കുചേരുന്നവർക്കായി വിവാഹത്തോടനുബന്ധിച്ച് യൂട്യൂബ് ലൈവ് ലിങ്ക് ഇവിടെ പങ്കുവെക്കാൻ ശ്രമിക്കുന്നതാണ്.\")}"
+                                } else {
+                                    "{tr(lang, \"Joining from afar? Celebrate with Liju & Sharon live on YouTube.\", \"ദൂരെ നിന്ന് ലിജുവിനോടും ഷാരോണിനോടുമൊപ്പം യൂട്യൂബ് ലൈവിലൂടെ പങ്കുചേരൂ.\")}"
+                                }
+                            }
+                        }
+                    }
+
+                    if YOUTUBE_LIVESTREAM_URL.is_empty() {
+                        span { class: "livestream-soon-pill",
+                            "{tr(lang, \"Link Coming Soon\", \"ലിങ്ക് ഉടൻ വരുന്നു\")}"
+                        }
+                    } else {
+                        a {
+                            href: "{YOUTUBE_LIVESTREAM_URL}",
+                            target: "_blank",
+                            rel: "noopener noreferrer",
+                            class: "btn btn-rose livestream-watch-btn",
+                            "{tr(lang, \"Watch on YouTube ↗\", \"യൂട്യൂബിൽ കാണുക ↗\")}"
                         }
                     }
                 }
