@@ -11,8 +11,6 @@ const ROUTE_THRISSUR: Asset = asset!("/assets/route_thrissur.jpg");
 const CHURCH_GHIBLI: Asset = asset!("/assets/route_church_ghibli.jpg");
 const RECEPTION_GHIBLI: Asset = asset!("/assets/route_tmk_arena_ghibli.jpg");
 
-const ATTIRE_GUESTS_GHIBLI: Asset = asset!("/assets/attire_guests_ghibli.jpg");
-
 const RSVP_LIJU_FOUNTAIN: Asset = asset!("/assets/rsvp_liju_fountain.jpg");
 const RSVP_SHARON_FOUNTAIN: Asset = asset!("/assets/rsvp_sharon_fountain.jpg");
 
@@ -1272,43 +1270,6 @@ fn AttireSection() -> Element {
                                     style: "background-color: {swatch.hex};",
                                 }
                                 "{tr(lang, swatch.name, swatch.name_ml)}"
-                            }
-                        }
-                    }
-                }
-
-                article { class: "ghibli-combined-showcase", "data-reveal": "",
-                    div { class: "ghibli-combined-frame",
-                        img {
-                            src: ATTIRE_GUESTS_GHIBLI,
-                            alt: "Vibrant Studio Ghibli wedding celebration scene showing men and women guests together in Pant and Shirt, Pastel Sarees, Mundu and Jubba, Salwar Suits, Pant and Kurta, and Flowing Anarkali",
-                            class: "ghibli-combined-img",
-                            decoding: "async",
-                        }
-                        div { class: "ghibli-shimmer-veil", "aria-hidden": "true" }
-                        span { class: "venue-mini-petal vp-1", "aria-hidden": "true" }
-                        span { class: "venue-mini-petal vp-2", "aria-hidden": "true" }
-                        span { class: "venue-mini-petal vp-3", "aria-hidden": "true" }
-                        span { class: "venue-firefly-mote fm-1", "aria-hidden": "true" }
-                        span { class: "venue-firefly-mote fm-3", "aria-hidden": "true" }
-                    }
-
-                    div { class: "combined-guide-columns",
-                        div { class: "combined-guide-col",
-                            span { class: "group-tag tag-sage", "{tr(lang, \"Gentlemen\", \"പുരുഷന്മാർ\")}" }
-                            div { class: "lookbook-style-pills",
-                                span { class: "lookbook-pill", "{tr(lang, \"Pant & Shirt\", \"പാന്റും ഷർട്ടും\")}" }
-                                span { class: "lookbook-pill", "{tr(lang, \"Pant & Kurta\", \"പാന്റും കുർത്തയും\")}" }
-                                span { class: "lookbook-pill", "{tr(lang, \"Mundu & Jubba\", \"മുണ്ടും ജുബ്ബയും\")}" }
-                            }
-                        }
-
-                        div { class: "combined-guide-col",
-                            span { class: "group-tag tag-rose", "{tr(lang, \"Ladies\", \"വനിതകൾ\")}" }
-                            div { class: "lookbook-style-pills",
-                                span { class: "lookbook-pill is-rose", "{tr(lang, \"Salwar Suits\", \"സൽവാർ സ്യൂട്ട്\")}" }
-                                span { class: "lookbook-pill is-rose", "{tr(lang, \"Sarees\", \"സാരികൾ\")}" }
-                                span { class: "lookbook-pill is-rose", "{tr(lang, \"Lehenga\", \"ലെഹംഗ\")}" }
                             }
                         }
                     }
