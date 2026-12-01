@@ -1977,8 +1977,8 @@ fn RsvpSection() -> Element {
                                 SheetSyncState::Failed => rsx! {
                                     p { class: "sheet-sync-pill is-failed",
                                         {match family_side() {
-                                            Some(FamilySide::Bride) => tr(lang, "Auto-save paused — please tap Inform Sharon ↗", "ഓട്ടോ-സേവ് തടസ്സപ്പെട്ടു — ഷാരോണിനെ അറിയിക്കുക ↗"),
-                                            _ => tr(lang, "Auto-save paused — please tap Inform Liju ↗", "ഓട്ടോ-സേവ് തടസ്സപ്പെട്ടു — ലിജുവിനെ അറിയിക്കുക ↗"),
+                                            Some(FamilySide::Bride) => tr(lang, "Auto-save paused — please tap Tell Sharon ↗", "ഓട്ടോ-സേവ് തടസ്സപ്പെട്ടു — ഷാരോണിനോട് പറയൂ ↗"),
+                                            _ => tr(lang, "Auto-save paused — please tap Tell Liju ↗", "ഓട്ടോ-സേവ് തടസ്സപ്പെട്ടു — ലിജുവിനോട് പറയൂ ↗"),
                                         }}
                                     }
                                 },
@@ -2032,8 +2032,8 @@ fn RsvpSection() -> Element {
                                 rel: "noopener noreferrer",
                                 class: "btn btn-rose",
                                 {match family_side() {
-                                    Some(FamilySide::Bride) => tr(lang, "Inform Sharon ↗", "ഷാരോണിനെ അറിയിക്കുക ↗"),
-                                    _ => tr(lang, "Inform Liju ↗", "ലിജുവിനെ അറിയിക്കുക ↗"),
+                                    Some(FamilySide::Bride) => tr(lang, "Tell Sharon ↗", "ഷാരോണിനോട് പറയൂ ↗"),
+                                    _ => tr(lang, "Tell Liju ↗", "ലിജുവിനോട് പറയൂ ↗"),
                                 }}
                             }
                             button {
