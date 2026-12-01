@@ -17,6 +17,7 @@ const RSVP_SHARON_FOUNTAIN: Asset = asset!("/assets/rsvp_sharon_fountain.jpg");
 const WEDDING_ICS: Asset = asset!("/assets/liju_sharon_wedding.ics");
 const RECEPTION_ICS: Asset = asset!("/assets/liju_sharon_reception.ics");
 const WEDDING_BGM: Asset = asset!("/assets/wedding_bgm.m4a");
+const WHATSAPP_GROUP_QR: Asset = asset!("/assets/whatsapp_group_qr.svg");
 
 const CHURCH_NAME: &str = "Lourde Matha Forane Church";
 const CHURCH_ADDRESS: &str = "Vadakkencherry, Kerala 678683";
@@ -31,6 +32,7 @@ const SHARON_WHATSAPP_NUMBER: &str = "919844348041";
 const GOOGLE_SHEETS_WEBHOOK_URL: &str = "https://script.google.com/macros/s/AKfycbwc5AE_05hsVLx0QKlHUwUGxtgN8wAbkuWMrQ41i7DwVnHyaZZzgzWYwPVxRtIL9KGNGg/exec";
 const MEMORY_WALL_URL: &str = "https://photos.app.goo.gl/1gW4Lzezf9qKHPKJ6";
 const YOUTUBE_LIVESTREAM_URL: &str = "";
+const WHATSAPP_GROUP_URL: &str = "https://chat.whatsapp.com/InBW7XbvDvp6FfBAzHkCHi?s=qt&p=i&iam=2";
 
 #[derive(Clone, Copy, PartialEq, Eq)]
 enum Lang {
@@ -1661,8 +1663,69 @@ fn VenueAndTravelSection() -> Element {
                             }
                         }
                     }
+
+                    GuestCoordinationGroupCard { in_keepsake: false }
                 }
 
+            }
+        }
+    }
+}
+
+#[component]
+fn GuestCoordinationGroupCard(in_keepsake: bool) -> Element {
+    let lang = use_context::<Signal<Lang>>()();
+    let card_class = if in_keepsake {
+        "guest-group-card is-inside-keepsake"
+    } else {
+        "guest-group-card"
+    };
+
+    rsx! {
+        div { class: "{card_class}",
+            a {
+                href: "{WHATSAPP_GROUP_URL}",
+                target: "_blank",
+                rel: "noopener noreferrer",
+                class: "guest-group-qr-link",
+                aria_label: tr(
+                    lang,
+                    "Join Liju & Sharon Guest Coordination WhatsApp Group",
+                    "ലിജു & ഷാരോൺ അതിഥികളുടെ വാട്സ്ആപ്പ് ഗ്രൂപ്പിൽ ചേരൂ",
+                ),
+                div { class: "guest-group-qr-frame",
+                    img {
+                        src: WHATSAPP_GROUP_QR,
+                        alt: "QR code for Liju & Sharon Guest Coordination WhatsApp Group",
+                        class: "guest-group-qr-img",
+                        loading: "lazy",
+                        decoding: "async",
+                    }
+                }
+                span { class: "guest-group-qr-hint",
+                    "{tr(lang, \"Scan or tap to join\", \"സ്കാൻ അല്ലെങ്കിൽ ടാപ്പ് ചെയ്യൂ\")}"
+                }
+            }
+
+            div { class: "guest-group-content",
+                span { class: "guest-group-badge",
+                    "{tr(lang, \"Chat opens 1 week before the wedding\", \"വിവാഹത്തിന് 1 ആഴ്ച മുൻപ് ചാറ്റ് തുറക്കും\")}"
+                }
+                h4 { class: "guest-group-title",
+                    "{tr(lang, \"Guest Coordination Group (WhatsApp)\", \"അതിഥികളുടെ വാട്സ്ആപ്പ് ഗ്രൂപ്പ്\")}"
+                }
+                p { class: "guest-group-desc",
+                    "{tr(lang, \"A common WhatsApp group for guests to coordinate travel, carpools, stays, or help each other out with anything for the wedding weekend. Join anytime — messaging opens 1 week before the big day.\", \"യാത്ര, കാർപൂൾ, താമസം, അല്ലെങ്കിൽ വിവാഹവുമായി ബന്ധപ്പെട്ട എന്തിനും അതിഥികൾക്ക് പരസ്പരം സഹായിക്കാനുള്ള പൊതു വാട്സ്ആപ്പ് ഗ്രൂപ്പാണിത്. എപ്പോൾ വേണമെങ്കിലും ചേരാം — വിവാഹത്തിന് ഒരാഴ്ച മുൻപ് ചാറ്റ് തുറക്കുന്നതാണ്.\")}"
+                }
+                div { class: "guest-group-actions",
+                    a {
+                        href: "{WHATSAPP_GROUP_URL}",
+                        target: "_blank",
+                        rel: "noopener noreferrer",
+                        class: "btn btn-sage guest-group-join-btn",
+                        "{tr(lang, \"Join WhatsApp Group ↗\", \"വാട്സ്ആപ്പ് ഗ്രൂപ്പിൽ ചേരൂ ↗\")}"
+                    }
+                }
             }
         }
     }
@@ -1913,7 +1976,10 @@ fn RsvpSection() -> Element {
                                 },
                                 SheetSyncState::Failed => rsx! {
                                     p { class: "sheet-sync-pill is-failed",
-                                        "{tr(lang, \"Auto-save paused — please tap Send on WhatsApp ↗\", \"ഓട്ടോ-സേവ് തടസ്സപ്പെട്ടു — വാട്സ്ആപ്പിൽ അയക്കുക ↗\")}"
+                                        {match family_side() {
+                                            Some(FamilySide::Bride) => tr(lang, "Auto-save paused — please tap Inform Sharon ↗", "ഓട്ടോ-സേവ് തടസ്സപ്പെട്ടു — ഷാരോണിനെ അറിയിക്കുക ↗"),
+                                            _ => tr(lang, "Auto-save paused — please tap Inform Liju ↗", "ഓട്ടോ-സേവ് തടസ്സപ്പെട്ടു — ലിജുവിനെ അറിയിക്കുക ↗"),
+                                        }}
                                     }
                                 },
                                 SheetSyncState::Idle => rsx! {},
@@ -1965,7 +2031,10 @@ fn RsvpSection() -> Element {
                                 target: "_blank",
                                 rel: "noopener noreferrer",
                                 class: "btn btn-rose",
-                                "{tr(lang, \"Send on WhatsApp ↗\", \"വാട്സ്ആപ്പിൽ അയക്കുക ↗\")}"
+                                {match family_side() {
+                                    Some(FamilySide::Bride) => tr(lang, "Inform Sharon ↗", "ഷാരോണിനെ അറിയിക്കുക ↗"),
+                                    _ => tr(lang, "Inform Liju ↗", "ലിജുവിനെ അറിയിക്കുക ↗"),
+                                }}
                             }
                             button {
                                 r#type: "button",
@@ -1986,6 +2055,10 @@ fn RsvpSection() -> Element {
                                 onclick: move |_| submitted.set(false),
                                 "{tr(lang, \"Edit Details\", \"തിരുത്തുക\")}"
                             }
+                        }
+
+                        if is_attending() {
+                            GuestCoordinationGroupCard { in_keepsake: true }
                         }
                     }
                 } else {
@@ -2329,6 +2402,12 @@ fn RsvpSection() -> Element {
                                 }
                             }
                         }
+                    }
+                }
+
+                if !(submitted() && is_attending()) {
+                    div { class: "rsvp-group-wrap", "data-reveal": "",
+                        GuestCoordinationGroupCard { in_keepsake: false }
                     }
                 }
             }
