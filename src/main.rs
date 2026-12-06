@@ -435,8 +435,8 @@ const EVENTS: &[EventInfo] = &[
         badge_ml: "ഞായർ • 3:00 PM",
         title: "Wedding",
         title_ml: "വിവാഹം",
-        subtitle: "Solemn Nuptial Mass, sacred vows & joyful blessings with family",
-        subtitle_ml: "തിരുവിവാഹ കുർബാന, വിശുദ്ധ പ്രതിജ്ഞകൾ & കുടുംബത്തോടൊപ്പമുള്ള പ്രാർത്ഥനാശീർവാദം",
+        subtitle: "Wedding Mass, sacred vows & joyful blessings with family",
+        subtitle_ml: "വിവാഹ കുർബാന, വിശുദ്ധ പ്രതിജ്ഞകൾ & കുടുംബത്തോടൊപ്പമുള്ള പ്രാർത്ഥനാശീർവാദം",
         date: "Sunday, 24 January 2027",
         date_ml: "ഞായർ, 24 ജനുവരി 2027",
         time: "3:00 PM",
@@ -1076,7 +1076,7 @@ fn HeroInvitationScene() -> Element {
                 CoupleGhibliCameo {}
 
                 p { class: "hero-invite-lead hero-stagger-2",
-                    "{tr(lang, \"With grateful hearts, both families joyfully invite you to celebrate the Holy Matrimony of\", \"ഹൃദയംഗമമായ നന്ദിയോടെ, ഞങ്ങളുടെ ഇരു കുടുംബങ്ങളും തിരുവിവാഹ ആശീർവാദത്തിലേക്ക് നിങ്ങളെ സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു\")}"
+                    "{tr(lang, \"With grateful hearts, both families joyfully invite you to celebrate the Wedding Mass of\", \"ഹൃദയംഗമമായ നന്ദിയോടെ, ഞങ്ങളുടെ ഇരു കുടുംബങ്ങളും വിവാഹ കുർബാനയിലേക്ക് നിങ്ങളെ സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു\")}"
                 }
 
                 h1 { class: if lang == Lang::Ml { "couple-monument couple-monument-ml hero-stagger-2" } else { "couple-monument hero-stagger-2" },
@@ -1157,7 +1157,7 @@ fn EventsSection() -> Element {
                     h2 { class: "section-heading", "{tr(lang, \"The Wedding Day\", \"വിവാഹ ദിനം\")}" }
                     div { class: "filigree-divider" }
                     p { class: "section-subcopy",
-                        "{tr(lang, \"Join Liju & Sharon on Sunday, 24 January 2027 in Vadakkencherry for the Holy Matrimony followed by the Reception.\", \"2027 ജനുവരി 24 ഞായറാഴ്ച വടക്കഞ്ചേരിയിൽ നടക്കുന്ന തിരുവിവാഹത്തിലും തുടർന്നുള്ള വിരുന്നിലും ലിജുവിനോടും ഷാരോണിനോടുമൊപ്പം പങ്കുചേരൂ.\")}"
+                        "{tr(lang, \"Join Liju & Sharon on Sunday, 24 January 2027 in Vadakkencherry for the Wedding Mass followed by the Reception.\", \"2027 ജനുവരി 24 ഞായറാഴ്ച വടക്കഞ്ചേരിയിൽ നടക്കുന്ന വിവാഹ കുർബാനയിലും തുടർന്നുള്ള വിരുന്നിലും ലിജുവിനോടും ഷാരോണിനോടുമൊപ്പം പങ്കുചേരൂ.\")}"
                     }
                 }
 
@@ -1448,7 +1448,7 @@ fn SchematicRouteMap() -> Element {
                         h4 { "{tr(lang, CHURCH_NAME, \"ലൂർദ് മാതാ ഫൊറോന പള്ളി\")}" }
                         p { class: "node-meta", "{tr(lang, \"Vadakkencherry • 3.5 km to TMK Arena\", \"വടക്കഞ്ചേരി • TMK അരീനയിലേക്ക് 3.5 കി.മീ\")}" }
                         p { class: "node-desc",
-                            {tr(lang, "Join us at 3:00 PM for the Solemn Nuptial Mass & wedding vows.", "3:00 PM-ന് തിരുവിവാഹ കുർബാനയിലും പ്രതിജ്ഞാ ചടങ്ങിലും പങ്കുചേരാം.")}
+                            {tr(lang, "Join us at 3:00 PM for the Wedding Mass & sacred vows.", "3:00 PM-ന് വിവാഹ കുർബാനയിലും പ്രതിജ്ഞാ ചടങ്ങിലും പങ്കുചേരാം.")}
                         }
                         div { class: "node-action-stack",
                             a {
