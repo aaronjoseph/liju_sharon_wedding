@@ -12,7 +12,7 @@ Workspace guide and rules for maintaining, building, and deploying the Dioxus 0.
 
 ### Families & Footer
 - **Groom:** Liju — S/o **Solly Thomas & Thomas Mathew**, *Kadankavil House, Vadakkencherry, Palakkad*.
-- **Bride:** Sharon — D/o **Anitha Joseph & Joseph Mathew**, *Kalloor House, Kavumbhagam, Thiruvalla*.
+- **Bride:** Sharon — D/o **Anitha Joseph & Joseph Mathew**, *Kalloor House, Sobha City, Bangalore*.
 - **Footer sign-off:** Display *"With love, Liya, Aaron & Hrudya"* (do not show *"Kadankavil & Kalloor Families"* in the footer).
 - **Omitted terms:** Keep `"Horizon"`, `"Diptych"`, `"IST"`, `"TCR"`, and all National Highway (`NH`) / highway / toll / tunnel route details omitted across all UI copy.
 
