@@ -1095,7 +1095,8 @@ fn HeroInvitationScene() -> Element {
                     div { class: "family-pillar",
                         span { class: "pillar-role", "{tr(lang, \"Bride • D/o\", \"വധു • മകൾ\")}" }
                         p { class: "pillar-parents", "{tr(lang, \"Anitha Joseph & Joseph Mathew\", \"അനിത ജോസഫ് & ജോസഫ് മാത്യു\")}" }
-                        p { class: "pillar-house", "{tr(lang, \"Kalloor House, Sobha City, Bangalore\", \"കല്ലൂർ വീട്, ശോഭ സിറ്റി, ബാംഗ്ലൂർ\")}" }
+                        p { class: "pillar-house", "{tr(lang, \"Kalloor House, Kavumbhagam, Thiruvalla\", \"കല്ലൂർ വീട്, കാവുംഭാഗം, തിരുവല്ല\")}" }
+                        p { class: "pillar-residing", "{tr(lang, \"Currently residing in Bangalore\", \"ഇപ്പോൾ ബാംഗ്ലൂരിൽ താമസിക്കുന്നു\")}" }
                     }
                 }
 
