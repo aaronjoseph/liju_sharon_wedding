@@ -1089,14 +1089,13 @@ fn HeroInvitationScene() -> Element {
                     div { class: "family-pillar",
                         span { class: "pillar-role", "{tr(lang, \"Groom • S/o\", \"വരൻ • മകൻ\")}" }
                         p { class: "pillar-parents", "{tr(lang, \"Solly Thomas & Thomas Mathew\", \"സോളി തോമസ് & തോമസ് മാത്യു\")}" }
-                        p { class: "pillar-house", "{tr(lang, \"Kadankavil House, Vadakkencherry, Palakkad\", \"കടങ്കാവിൽ വീട്, വടക്കഞ്ചേരി, പാലക്കാട്\")}" }
+                        p { class: "pillar-house", "{tr(lang, \"Kadankavil House\", \"കടങ്കാവിൽ വീട്\")}" }
                     }
                     div { class: "pillar-divider", "aria-hidden": "true" }
                     div { class: "family-pillar",
                         span { class: "pillar-role", "{tr(lang, \"Bride • D/o\", \"വധു • മകൾ\")}" }
                         p { class: "pillar-parents", "{tr(lang, \"Anitha Joseph & Joseph Mathew\", \"അനിത ജോസഫ് & ജോസഫ് മാത്യു\")}" }
-                        p { class: "pillar-house", "{tr(lang, \"Kalloor House, Kavumbhagam, Thiruvalla\", \"കല്ലൂർ വീട്, കാവുംഭാഗം, തിരുവല്ല\")}" }
-                        p { class: "pillar-residing", "{tr(lang, \"Currently residing in Bangalore\", \"ഇപ്പോൾ ബാംഗ്ലൂരിൽ താമസിക്കുന്നു\")}" }
+                        p { class: "pillar-house", "{tr(lang, \"Kalloor House\", \"കല്ലൂർ വീട്\")}" }
                     }
                 }
 

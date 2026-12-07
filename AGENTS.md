@@ -11,8 +11,8 @@ Workspace guide and rules for maintaining, building, and deploying the Dioxus 0.
 - **Scripture:** *“And the two shall become one”* — Ephesians 5:31.
 
 ### Families & Footer
-- **Groom:** Liju — S/o **Solly Thomas & Thomas Mathew**, *Kadankavil House, Vadakkencherry, Palakkad*.
-- **Bride:** Sharon — D/o **Anitha Joseph & Joseph Mathew**, *Kalloor House, Kavumbhagam, Thiruvalla* (*Currently residing in Bangalore*).
+- **Groom:** Liju — S/o **Solly Thomas & Thomas Mathew**, *Kadankavil House*.
+- **Bride:** Sharon — D/o **Anitha Joseph & Joseph Mathew**, *Kalloor House*.
 - **Footer sign-off:** Display *"With love, Liya, Aaron & Hrudya"* (do not show *"Kadankavil & Kalloor Families"* in the footer).
 - **Omitted terms:** Keep `"Horizon"`, `"Diptych"`, `"IST"`, `"TCR"`, and all National Highway (`NH`) / highway / toll / tunnel route details omitted across all UI copy.
 
