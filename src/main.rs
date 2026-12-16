@@ -2433,7 +2433,7 @@ fn RsvpSection() -> Element {
                             "{tr(lang, \"No Boxed Gifts, Please\", \"ബോക്സ് സമ്മാനങ്ങൾ വേണ്ട\")}"
                         }
                         p { class: "gift-note-copy",
-                            "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. Since we’ll be travelling after the celebrations, we kindly request no boxed gifts — if you wish to bless us with a gift, a small contribution in an envelope towards our new beginning would be warmly appreciated.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. വിവാഹശേഷമുള്ള യാത്രകൾ പരിഗണിച്ച് ബോക്സ് സമ്മാനങ്ങൾ ഒഴിവാക്കണമെന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു — ഞങ്ങളുടെ പുതിയ തുടക്കത്തിന് ആശംസകളോടൊപ്പം ഒരു ചെറിയ കവറിലുള്ള സ്നേഹസമ്മാനം സന്തോഷപൂർവ്വം സ്വീകരിക്കുന്നതാണ്.\")}"
+                            "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. Since we’ll be travelling after the celebrations, we kindly request no boxed gifts.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. വിവാഹശേഷമുള്ള യാത്രകൾ പരിഗണിച്ച് ബോക്സ് സമ്മാനങ്ങൾ ഒഴിവാക്കണമെന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു.\")}"
                         }
                     }
                 }
