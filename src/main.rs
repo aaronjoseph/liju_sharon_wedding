@@ -1205,20 +1205,12 @@ fn EventsSection() -> Element {
                 }
 
                 aside { class: "gift-note-card", "data-reveal": "", aria_label: tr(lang, "A gentle note on gifts", "സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്"),
-                    div { class: "gift-note-body",
-                        span { class: "gift-note-eyebrow",
-                            "{tr(lang, \"A Gentle Note on Gifts\", \"സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്\")}"
-                        }
-                        p { class: "gift-note-copy",
-                            "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. Since we’ll be travelling right after the celebrations, we kindly ask for your blessings instead of boxed gifts.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. ആഘോഷങ്ങൾക്ക് ശേഷം ഉടൻ തന്നെ യാത്ര തിരിക്കുന്നതിനാൽ, ബോക്സ് സമ്മാനങ്ങൾക്ക് പകരം നിങ്ങളുടെ അനുഗ്രഹം മാത്രം മതി എന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു.\")}"
-                        }
-                    }
                     div { class: "gift-note-emblems",
                         div { class: "gift-note-badge",
                             svg {
                                 view_box: "0 0 64 64",
-                                width: "48",
-                                height: "48",
+                                width: "38",
+                                height: "38",
                                 fill: "none",
                                 "aria-hidden": "true",
                                 /* Soft champagne halo medallion */
@@ -1241,8 +1233,8 @@ fn EventsSection() -> Element {
                         div { class: "gift-note-badge",
                             svg {
                                 view_box: "0 0 64 64",
-                                width: "48",
-                                height: "48",
+                                width: "38",
+                                height: "38",
                                 fill: "none",
                                 "aria-hidden": "true",
                                 /* Soft champagne halo medallion */
@@ -1266,6 +1258,14 @@ fn EventsSection() -> Element {
                             span { class: "gift-note-badge-label",
                                 "{tr(lang, \"No Bouquets\", \"പൂച്ചെണ്ട് വേണ്ട\")}"
                             }
+                        }
+                    }
+                    div { class: "gift-note-body",
+                        span { class: "gift-note-eyebrow",
+                            "{tr(lang, \"A Gentle Note on Gifts\", \"സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്\")}"
+                        }
+                        p { class: "gift-note-copy",
+                            "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. Since we’ll be travelling right after the celebrations, we kindly ask for your blessings instead of boxed gifts.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. ആഘോഷങ്ങൾക്ക് ശേഷം ഉടൻ തന്നെ യാത്ര തിരിക്കുന്നതിനാൽ, ബോക്സ് സമ്മാനങ്ങൾക്ക് പകരം നിങ്ങളുടെ അനുഗ്രഹം മാത്രം മതി എന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു.\")}"
                         }
                     }
                 }
