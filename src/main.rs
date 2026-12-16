@@ -1205,31 +1205,64 @@ fn EventsSection() -> Element {
                 }
 
                 aside { class: "gift-note-card", "data-reveal": "", aria_label: tr(lang, "A gentle note on gifts", "സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്"),
-                    div { class: "gift-note-emblem", "aria-hidden": "true",
-                        svg {
-                            view_box: "0 0 64 64",
-                            width: "52",
-                            height: "52",
-                            fill: "none",
-                            /* Soft champagne halo circle */
-                            circle { cx: "32", cy: "32", r: "30", fill: "#fbf4e6", stroke: "#d9b984", "stroke-width": "1.5" }
-                            /* Subtle botanical sprigs on left & right */
-                            path { d: "M12 40c-2-5 0-11 4-14", stroke: "#8aa178", "stroke-width": "1.6", "stroke-linecap": "round" }
-                            path { d: "M52 40c2-5 0-11-4-14", stroke: "#8aa178", "stroke-width": "1.6", "stroke-linecap": "round" }
-                            /* Sealed keepsake envelope */
-                            rect { x: "16", y: "21", width: "32", height: "23", rx: "4", fill: "#fffdf9", stroke: "#b58e54", "stroke-width": "1.7" }
-                            path { d: "M17.5 23.5L32 34.5l14.5-11", stroke: "#b58e54", "stroke-width": "1.6", "stroke-linecap": "round", "stroke-linejoin": "round" }
-                            /* Dusty-rose wax seal heart */
-                            circle { cx: "32", cy: "34.5", r: "5.2", fill: "#d68a98" }
-                            path { d: "M32 37.2s-2.7-1.6-2.7-3.2a1.45 1.45 0 0 1 2.7-.7 1.45 1.45 0 0 1 2.7.7c0 1.6-2.7 3.2-2.7 3.2Z", fill: "#fffdf9" }
+                    div { class: "gift-note-emblems",
+                        div { class: "gift-note-badge",
+                            svg {
+                                view_box: "0 0 64 64",
+                                width: "48",
+                                height: "48",
+                                fill: "none",
+                                "aria-hidden": "true",
+                                /* Soft champagne halo medallion */
+                                circle { cx: "32", cy: "32", r: "29.5", fill: "#fbf4e6", stroke: "#d9b984", "stroke-width": "1.5" }
+                                circle { cx: "32", cy: "32", r: "25.5", fill: "none", stroke: "#ebd6b3", "stroke-width": "0.9" }
+                                /* Gift box + ribbon bow */
+                                rect { x: "20", y: "29", width: "24", height: "17", rx: "2.5", fill: "#fffdf9", stroke: "#b58e54", "stroke-width": "1.65" }
+                                rect { x: "18", y: "24", width: "28", height: "6", rx: "2", fill: "#fbf6ec", stroke: "#b58e54", "stroke-width": "1.65" }
+                                line { x1: "32", y1: "24", x2: "32", y2: "46", stroke: "#d68a98", "stroke-width": "2" }
+                                path { d: "M32 24c-3.8-5.5-9.5-4.5-8.5-1.2.6 2 4.4 1.6 8.5 1.2Z", fill: "#f5dde2", stroke: "#b58e54", "stroke-width": "1.35", "stroke-linejoin": "round" }
+                                path { d: "M32 24c3.8-5.5 9.5-4.5 8.5-1.2-.6 2-4.4 1.6-8.5 1.2Z", fill: "#f5dde2", stroke: "#b58e54", "stroke-width": "1.35", "stroke-linejoin": "round" }
+                                /* Gentle dusty-rose slash with ivory knock-out */
+                                line { x1: "15.5", y1: "15.5", x2: "48.5", y2: "48.5", stroke: "#fbf4e6", "stroke-width": "5.2", "stroke-linecap": "round" }
+                                line { x1: "15.5", y1: "15.5", x2: "48.5", y2: "48.5", stroke: "#a95c6b", "stroke-width": "2.3", "stroke-linecap": "round" }
+                            }
+                            span { class: "gift-note-badge-label",
+                                "{tr(lang, \"No Boxes\", \"ബോക്സ് വേണ്ട\")}"
+                            }
+                        }
+                        div { class: "gift-note-badge",
+                            svg {
+                                view_box: "0 0 64 64",
+                                width: "48",
+                                height: "48",
+                                fill: "none",
+                                "aria-hidden": "true",
+                                /* Soft champagne halo medallion */
+                                circle { cx: "32", cy: "32", r: "29.5", fill: "#fbf4e6", stroke: "#d9b984", "stroke-width": "1.5" }
+                                circle { cx: "32", cy: "32", r: "25.5", fill: "none", stroke: "#ebd6b3", "stroke-width": "0.9" }
+                                /* Sage leaves */
+                                path { d: "M24 30c-4.5-2.5-6-7.5-3.5-9.5 2.8 1.5 4.8 5 3.5 9.5Z", fill: "#d8e3cf", stroke: "#6e8660", "stroke-width": "1.3", "stroke-linejoin": "round" }
+                                path { d: "M40 30c4.5-2.5 6-7.5 3.5-9.5-2.8 1.5-4.8 5-3.5 9.5Z", fill: "#d8e3cf", stroke: "#6e8660", "stroke-width": "1.3", "stroke-linejoin": "round" }
+                                /* Bouquet paper cone wrap & ribbon */
+                                path { d: "M22 30l10 18 10-18Z", fill: "#fffdf9", stroke: "#b58e54", "stroke-width": "1.65", "stroke-linejoin": "round" }
+                                path { d: "M27.2 39.5c2.2 1.2 7.4 1.2 9.6 0", stroke: "#d68a98", "stroke-width": "2", "stroke-linecap": "round" }
+                                /* Delicate floral blooms */
+                                circle { cx: "25.5", cy: "25.5", r: "4.3", fill: "#f2cdd4", stroke: "#a95c6b", "stroke-width": "1.35" }
+                                circle { cx: "38.5", cy: "25.5", r: "4.3", fill: "#f5e6cc", stroke: "#b58e54", "stroke-width": "1.35" }
+                                circle { cx: "32", cy: "21", r: "4.8", fill: "#e5a6b2", stroke: "#a95c6b", "stroke-width": "1.4" }
+                                circle { cx: "32", cy: "21", r: "1.4", fill: "#fffdf9" }
+                                /* Gentle dusty-rose slash with ivory knock-out */
+                                line { x1: "15.5", y1: "15.5", x2: "48.5", y2: "48.5", stroke: "#fbf4e6", "stroke-width": "5.2", "stroke-linecap": "round" }
+                                line { x1: "15.5", y1: "15.5", x2: "48.5", y2: "48.5", stroke: "#a95c6b", "stroke-width": "2.3", "stroke-linecap": "round" }
+                            }
+                            span { class: "gift-note-badge-label",
+                                "{tr(lang, \"No Bouquets\", \"പൂച്ചെണ്ട് വേണ്ട\")}"
+                            }
                         }
                     }
                     div { class: "gift-note-body",
                         span { class: "gift-note-eyebrow",
                             "{tr(lang, \"A Gentle Note on Gifts\", \"സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്\")}"
-                        }
-                        h4 { class: "gift-note-title",
-                            "{tr(lang, \"No Boxed Gifts, Please\", \"ബോക്സ് സമ്മാനങ്ങൾ വേണ്ട\")}"
                         }
                         p { class: "gift-note-copy",
                             "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. Since we’ll be travelling right after the celebrations, we kindly ask for your blessings instead of boxed gifts.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. ആഘോഷങ്ങൾക്ക് ശേഷം ഉടൻ തന്നെ യാത്ര തിരിക്കുന്നതിനാൽ, ബോക്സ് സമ്മാനങ്ങൾക്ക് പകരം നിങ്ങളുടെ അനുഗ്രഹം മാത്രം മതി എന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു.\")}"
