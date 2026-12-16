@@ -1813,12 +1813,16 @@ h4 {
     margin: 1.55rem auto 0;
 }
 
+.gift-note-card + .livestream-banner {
+    margin-top: 1.25rem;
+}
+
 /* ========================================================
-   GENTLE NOTE ON GIFTS CARD (BETWEEN RSVP & WHATSAPP GROUP)
+   GENTLE NOTE ON GIFTS CARD (ABOVE YOUTUBE LIVESTREAM)
    ======================================================== */
 .gift-note-card {
     max-width: 780px;
-    margin: 1.85rem auto 0;
+    margin: 2rem auto 0;
     padding: 1.35rem 1.7rem;
     border-radius: 24px;
     background:

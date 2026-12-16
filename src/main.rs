@@ -1204,6 +1204,39 @@ fn EventsSection() -> Element {
                     }
                 }
 
+                aside { class: "gift-note-card", "data-reveal": "", aria_label: tr(lang, "A gentle note on gifts", "സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്"),
+                    div { class: "gift-note-emblem", "aria-hidden": "true",
+                        svg {
+                            view_box: "0 0 64 64",
+                            width: "52",
+                            height: "52",
+                            fill: "none",
+                            /* Soft champagne halo circle */
+                            circle { cx: "32", cy: "32", r: "30", fill: "#fbf4e6", stroke: "#d9b984", "stroke-width": "1.5" }
+                            /* Subtle botanical sprigs on left & right */
+                            path { d: "M12 40c-2-5 0-11 4-14", stroke: "#8aa178", "stroke-width": "1.6", "stroke-linecap": "round" }
+                            path { d: "M52 40c2-5 0-11-4-14", stroke: "#8aa178", "stroke-width": "1.6", "stroke-linecap": "round" }
+                            /* Sealed keepsake envelope */
+                            rect { x: "16", y: "21", width: "32", height: "23", rx: "4", fill: "#fffdf9", stroke: "#b58e54", "stroke-width": "1.7" }
+                            path { d: "M17.5 23.5L32 34.5l14.5-11", stroke: "#b58e54", "stroke-width": "1.6", "stroke-linecap": "round", "stroke-linejoin": "round" }
+                            /* Dusty-rose wax seal heart */
+                            circle { cx: "32", cy: "34.5", r: "5.2", fill: "#d68a98" }
+                            path { d: "M32 37.2s-2.7-1.6-2.7-3.2a1.45 1.45 0 0 1 2.7-.7 1.45 1.45 0 0 1 2.7.7c0 1.6-2.7 3.2-2.7 3.2Z", fill: "#fffdf9" }
+                        }
+                    }
+                    div { class: "gift-note-body",
+                        span { class: "gift-note-eyebrow",
+                            "{tr(lang, \"A Gentle Note on Gifts\", \"സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്\")}"
+                        }
+                        h4 { class: "gift-note-title",
+                            "{tr(lang, \"No Boxed Gifts, Please\", \"ബോക്സ് സമ്മാനങ്ങൾ വേണ്ട\")}"
+                        }
+                        p { class: "gift-note-copy",
+                            "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. Since we’ll be travelling right after the celebrations, we kindly ask for your blessings instead of boxed gifts.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. ആഘോഷങ്ങൾക്ക് ശേഷം ഉടൻ തന്നെ യാത്ര തിരിക്കുന്നതിനാൽ, ബോക്സ് സമ്മാനങ്ങൾക്ക് പകരം നിങ്ങളുടെ അനുഗ്രഹം മാത്രം മതി എന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു.\")}"
+                        }
+                    }
+                }
+
                 div { class: "livestream-banner", "data-reveal": "",
                     div { class: "livestream-info",
                         span { class: "livestream-icon-badge", "aria-hidden": "true",
@@ -2401,39 +2434,6 @@ fn RsvpSection() -> Element {
                                     "{tr(lang, \"Create RSVP Note →\", \"RSVP കുറിപ്പ് തയ്യാറാക്കുക →\")}"
                                 }
                             }
-                        }
-                    }
-                }
-
-                aside { class: "gift-note-card", "data-reveal": "", aria_label: tr(lang, "A gentle note on gifts", "സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്"),
-                    div { class: "gift-note-emblem", "aria-hidden": "true",
-                        svg {
-                            view_box: "0 0 64 64",
-                            width: "52",
-                            height: "52",
-                            fill: "none",
-                            /* Soft champagne halo circle */
-                            circle { cx: "32", cy: "32", r: "30", fill: "#fbf4e6", stroke: "#d9b984", "stroke-width": "1.5" }
-                            /* Subtle botanical sprigs on left & right */
-                            path { d: "M12 40c-2-5 0-11 4-14", stroke: "#8aa178", "stroke-width": "1.6", "stroke-linecap": "round" }
-                            path { d: "M52 40c2-5 0-11-4-14", stroke: "#8aa178", "stroke-width": "1.6", "stroke-linecap": "round" }
-                            /* Sealed keepsake envelope */
-                            rect { x: "16", y: "21", width: "32", height: "23", rx: "4", fill: "#fffdf9", stroke: "#b58e54", "stroke-width": "1.7" }
-                            path { d: "M17.5 23.5L32 34.5l14.5-11", stroke: "#b58e54", "stroke-width": "1.6", "stroke-linecap": "round", "stroke-linejoin": "round" }
-                            /* Dusty-rose wax seal heart */
-                            circle { cx: "32", cy: "34.5", r: "5.2", fill: "#d68a98" }
-                            path { d: "M32 37.2s-2.7-1.6-2.7-3.2a1.45 1.45 0 0 1 2.7-.7 1.45 1.45 0 0 1 2.7.7c0 1.6-2.7 3.2-2.7 3.2Z", fill: "#fffdf9" }
-                        }
-                    }
-                    div { class: "gift-note-body",
-                        span { class: "gift-note-eyebrow",
-                            "{tr(lang, \"A Gentle Note on Gifts\", \"സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്\")}"
-                        }
-                        h4 { class: "gift-note-title",
-                            "{tr(lang, \"No Boxed Gifts, Please\", \"ബോക്സ് സമ്മാനങ്ങൾ വേണ്ട\")}"
-                        }
-                        p { class: "gift-note-copy",
-                            "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. Since we’ll be travelling after the celebrations, we kindly request no boxed gifts.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. വിവാഹശേഷമുള്ള യാത്രകൾ പരിഗണിച്ച് ബോക്സ് സമ്മാനങ്ങൾ ഒഴിവാക്കണമെന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു.\")}"
                         }
                     }
                 }
