@@ -1265,7 +1265,7 @@ fn EventsSection() -> Element {
                             "{tr(lang, \"A Gentle Note on Gifts\", \"സമ്മാനങ്ങളെക്കുറിച്ച് ഒരു ചെറിയ കുറിപ്പ്\")}"
                         }
                         p { class: "gift-note-copy",
-                            "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. Since we’ll be travelling right after the celebrations, we kindly ask for your blessings instead of boxed gifts.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. ആഘോഷങ്ങൾക്ക് ശേഷം ഉടൻ തന്നെ യാത്ര തിരിക്കുന്നതിനാൽ, ബോക്സ് സമ്മാനങ്ങൾക്ക് പകരം നിങ്ങളുടെ അനുഗ്രഹം മാത്രം മതി എന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു.\")}"
+                            "{tr(lang, \"Your presence and prayers are the greatest gift we could ask for. We kindly ask for your blessings instead of boxed gifts.\", \"നിങ്ങളുടെ സാന്നിധ്യവും പ്രാർത്ഥനയുമാണ് ഞങ്ങൾക്കേറ്റവും വലിയ സമ്മാനം. ബോക്സ് സമ്മാനങ്ങൾക്ക് പകരം നിങ്ങളുടെ അനുഗ്രഹം മാത്രം മതി എന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു.\")}"
                         }
                     }
                 }
